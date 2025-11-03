@@ -12,6 +12,16 @@ Bu Python betiği, bilgisayarınızdaki dosyaları yönetmenize yardımcı olmak
     - **Atla (s):** Mevcut dosyayı atlayıp bir sonrakine geçer.
     - **Çık (q):** Betiği sonlandırır.
 
+## Gereksinimler
+
+Bu betik, Python'un standart kütüphanesi olan `tkinter`'ı kullanır. Çoğu Python kurulumunda `tkinter` varsayılan olarak gelir. Eğer `tkinter`'ın eksik olduğuna dair bir hata alırsanız (örneğin, `No module named '_tkinter'`), manuel olarak kurmanız gerekebilir.
+
+- **Debian/Ubuntu tabanlı Linux dağıtımları için:**
+  ```bash
+  sudo apt-get update
+  sudo apt-get install python3-tk
+  ```
+
 ## Nasıl Kullanılır
 
 Betiği çalıştırmak için Python 3'ün yüklü olması gerekir.
